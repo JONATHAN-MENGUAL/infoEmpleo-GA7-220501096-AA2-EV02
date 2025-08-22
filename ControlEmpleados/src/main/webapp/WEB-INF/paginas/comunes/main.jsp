@@ -1,3 +1,4 @@
+<!-- /webapps/infoEmpleo-GA7-220501096-AA2-EV02/ControlEmpleados/src/main/webapp/WEB-INF/paginas/comunes/main.jsp -->
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 
   <%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>

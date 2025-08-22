@@ -30,8 +30,7 @@
 
 <body>
   <div class="main-layout flex min-h-full flex-col p-20 bg-slate-300 font-nanum">
-    <div
-      class="mx-auto flex w-full max-w-7xl items-start px-0 py-0 sm:px-6 lg:px-8 border-4 border-gray-400 rounded-[32px] bg-white">
+    <div class="mx-auto flex w-full max-w-7xl items-start px-0 py-0 sm:px-6 lg:px-8 border-4 border-gray-400 rounded-[32px] bg-white">
       <!--aside-left-->
       <jsp:include page="/WEB-INF/paginas/comunes/aside-left.jsp" />
       <!--main-->

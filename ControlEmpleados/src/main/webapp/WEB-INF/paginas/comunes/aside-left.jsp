@@ -1,7 +1,9 @@
+<!-- /webapps/infoEmpleo-GA7-220501096-AA2-EV02/ControlEmpleados/src/main/webapp/WEB-INF/paginas/comunes/aside-left.jsp -->
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
     <aside class="sticky top-8 hidden w-64 shrink-0 lg:block ">
         <aside class="sticky top-8 hidden w-64 shrink-0 lg:block ">
-            <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8"><a href="/"><img
+            <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+            <a href="/"><img
                         alt="Your Company" src="${pageContext.request.contextPath}/assets/Logo.png"
                         class="h-10 w-auto"></a>
                 <div>
