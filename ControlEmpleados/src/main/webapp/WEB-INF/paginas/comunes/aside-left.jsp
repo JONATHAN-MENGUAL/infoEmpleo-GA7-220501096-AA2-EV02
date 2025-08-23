@@ -43,6 +43,9 @@
                             </path>
                         </svg>
                         Información personal
+
+
+                        
                     </button>
                 </a>
             </div>
